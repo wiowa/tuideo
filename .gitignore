@@ -1,0 +1,15 @@
+/target
+**/*.rs.bk
+*.pdb
+
+.DS_Store
+.idea/
+.vscode/
+.claude/
+
+# Media samples / outputs
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm

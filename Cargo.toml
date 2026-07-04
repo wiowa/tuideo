@@ -1,0 +1,30 @@
+[package]
+name = "tuideo"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+authors = ["wiowa"]
+description = "Watch videos as ASCII art in your terminal."
+license = "MIT"
+repository = "https://github.com/wiowa/tuideo"
+homepage = "https://github.com/wiowa/tuideo"
+documentation = "https://github.com/wiowa/tuideo"
+readme = "README.md"
+keywords = ["video", "ascii", "terminal", "tui", "braille"]
+categories = ["command-line-utilities", "multimedia::video"]
+
+[dependencies]
+clap = { version = "4.5.61", features = ["derive"] }
+color-eyre = "0.6.5"
+crossterm = "0.29.0"
+ffmpeg-next = "8.1.0"
+image = "0.25.6"
+ratatui = "0.29.0"
+rodio = "0.21.1"
+tracing = "0.1.44"
+tracing-subscriber = { version = "0.3.23", features = ["env-filter"] }
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true
